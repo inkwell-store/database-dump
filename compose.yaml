@@ -1,0 +1,27 @@
+name: dataset-dump
+
+services:
+
+  database: 
+    image: postgres:18.4-trixie
+    environment:
+      # Superuser credentials. The database for it will have the name 'admin'
+      POSTGRES_PASSWORD: admin
+      POSTGRES_USER: admin
+    
+    volumes:
+      # Provides a way for the database container to access the initialization script
+      # which creates the databases and sets up users and privileges.
+      - type: bind
+        source: ./init_script.sql
+        target: /docker-entrypoint-initdb.d/init_script.sql
+        read_only: true
+    
+  # Lightweight browser database manager 
+  adminer:
+    depends_on: 
+      - database
+    image: adminer:6.1.1
+    restart: always
+    ports:
+      - 8079:8080
