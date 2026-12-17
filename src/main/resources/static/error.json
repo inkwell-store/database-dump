@@ -1,0 +1,57 @@
+{
+    "name": "Joanna Truman",
+    "key": "/authors/OL10215628A",
+    "type": {
+        "key": "/type/author"
+    },
+    "photos": [
+        12617943
+    ],
+    "links": [
+        {
+            "url": "http://joannatruman.com",
+            "title": "Official site",
+            "type": {
+                "key": "/type/link"
+            }
+        },
+        {
+            "title": "Twitch",
+            "url": "https://www.twitch.tv/nimblefizz",
+            "type": {
+                "key": "/type/link"
+            }
+        },
+        {
+            "url": "https://twitter.com/joannatruman",
+            "title": "Twitter",
+            "type": {
+                "key": "/type/link"
+            }
+        },
+        {
+            "title": "Instagram",
+            "url": "https://www.instagram.com/joannatruman/",
+            "type": {
+                "key": "/type/link"
+            }
+        }
+    ],
+    "bio": {
+        "type": "/type/text",
+        "value": "Joanna Truman is a writer, filmmaker, and photographer based in Los Angeles, where she is the creative director of Soapbox Films and was a writer on Season One of the Disney+ show Muppets Now. She has published speculative fiction in Apex Magazine and Luna Station Quarterly and was featured in the nationally broadcast NPR program To the Best of Our Knowledge. She also enjoys streaming video games and various shenanigans on Twitch."
+    },
+    "remote_ids": {
+        "goodreads": "16389095"
+    },
+    "latest_revision": 3,
+    "revision": 3,
+    "created": {
+        "type": "/type/datetime",
+        "value": "2022-02-05T17:11:49.237918"
+    },
+    "last_modified": {
+        "type": "/type/datetime",
+        "value": "2022-02-05T18:23:27.567688"
+    }
+}

@@ -1,0 +1,20 @@
+{
+    "type": {
+        "key": "/type/author"
+    },
+    "name": "Andr\u00e9 Roth",
+    "key": "/authors/OL10000004A",
+    "source_records": [
+        "bwb:9782294729706"
+    ],
+    "latest_revision": 1,
+    "revision": 1,
+    "created": {
+        "type": "/type/datetime",
+        "value": "2021-12-26T21:20:34.342686"
+    },
+    "last_modified": {
+        "type": "/type/datetime",
+        "value": "2021-12-26T21:20:34.342686"
+    }
+}

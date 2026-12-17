@@ -8,7 +8,8 @@ services:
       # Superuser credentials. The database for it will have the name 'admin'
       POSTGRES_PASSWORD: admin
       POSTGRES_USER: admin
-    
+    ports:
+      - "5432:5432"
     volumes:
       # Provides a way for the database container to access the initialization script
       # which creates the databases and sets up users and privileges.

@@ -1,0 +1,46 @@
+{
+    "title": "Index to the House of Lords Parliamentary Debates",
+    "authors": [
+        {
+            "key": "/authors/OL46053A"
+        }
+    ],
+    "publish_date": "February 27, 1997",
+    "publishers": [
+        "Stationery Office Books"
+    ],
+    "physical_format": "Paperback",
+    "subjects": [
+        "Central government",
+        "United Kingdom, Great Britain"
+    ],
+    "isbn_10": [
+        "0107716887"
+    ],
+    "isbn_13": [
+        "9780107716882"
+    ],
+    "type": {
+        "key": "/type/edition"
+    },
+    "source_records": [
+        "amazon:0107716887"
+    ],
+    "key": "/books/OL10000008M",
+    "number_of_pages": 8,
+    "works": [
+        {
+            "key": "/works/OL14903346W"
+        }
+    ],
+    "latest_revision": 3,
+    "revision": 3,
+    "created": {
+        "type": "/type/datetime",
+        "value": "2008-04-30T09:38:13.731961"
+    },
+    "last_modified": {
+        "type": "/type/datetime",
+        "value": "2026-01-03T18:14:02.834193"
+    }
+}
